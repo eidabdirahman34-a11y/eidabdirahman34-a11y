@@ -89,34 +89,22 @@ These are projects already identified in my portfolio. Their individual reposito
 | Calculator | Interactive calculation application |
 | Personal Portfolio | Professional developer portfolio |
 | To-Do Application | Task management and productivity |
-| Authentication To-Do App | Task management with user authentication |
+| Authentication To-Do App | Task management with user authentication
+| Learning Management System | Courses, lessons and assessments 
+| URL Shortener & Analytics | Short links and click tracking
+| REST API Authentication Service | JWT, roles and password recovery
+| Inventory & POS System | Stock, sales, invoices and reports
 
-### Planned Projects
-
-The following are future portfolio projects, not completed projects.
-
-| Project | Main Features | Technology |
-|---|---|---|
-| Project Management SaaS | Teams, tasks, roles and analytics | React, Node.js, PostgreSQL |
-| Inventory & POS System | Stock, sales, invoices and reports | React, Express, MySQL |
-| Real-Time Chat Application | Messaging, groups and online status | React, Socket.IO, MongoDB |
-| Job Recruitment Platform | Job listings and applications | React, Node.js, PostgreSQL |
-| Personal Finance Tracker | Budgets, transactions and analytics | React, Python, PostgreSQL |
-| Learning Management System | Courses, lessons and assessments | React, FastAPI, PostgreSQL |
-| URL Shortener & Analytics | Short links and click tracking | React, Node.js, MongoDB |
-| REST API Authentication Service | JWT, roles and password recovery | Node.js, Express, MySQL |
-
----
 
 ## 🎓 Education
 
-**Bachelor of Computer Science**
+Education & Certifications
 
-University of Hargeisa
-
-Expected Graduation: August 2027
-
----
+- **BSc Computer Science** — University of Hargeisa (Expected 2027)
+- **Diploma in Full-Stack Web Development** — Somaliland Innovation Zone
+- **Certificate in Cybersecurity** — Somaliland Innovation Zone
+- **Diploma in Multimedia & Graphic Design** — Tiigsi Technology Academy
+- **Certificate in Computer Unlocking & Programming** — Micro Technology Center
 
 ## 📊 GitHub Statistics
 
